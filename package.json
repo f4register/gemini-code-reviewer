@@ -1,0 +1,48 @@
+{
+  "name": "gemini-code-reviewer",
+  "displayName": "Gemini Code Reviewer",
+  "description": "AI-powered code review using Gemini AI",
+  "version": "0.1.0",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Linters"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "gemini-reviewer.scanFile",
+        "title": "Gemini: Scan Current File",
+        "category": "AI Code Review"
+      },
+      {
+        "command": "gemini-reviewer.scanProject",
+        "title": "Gemini: Scan Project",
+        "category": "AI Code Review"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/node": "^25.0.3",
+    "@types/vscode": "^1.107.0",
+    "@vscode/vsce": "^3.7.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.13.2",
+    "google-auth-library": "^10.5.0"
+  }
+}

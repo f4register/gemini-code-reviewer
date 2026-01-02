@@ -1,0 +1,874 @@
+/*!
+ * mime-db
+ * Copyright(c) 2014 Jonathan Ong
+ * Copyright(c) 2015-2022 Douglas Christopher Wilson
+ * MIT Licensed
+ */
+
+/*!
+ * mime-types
+ * Copyright(c) 2014 Jonathan Ong
+ * Copyright(c) 2015 Douglas Christopher Wilson
+ * MIT Licensed
+ */
+
+/*! ../../../package.json */
+
+/*! ../../package.json */
+
+/*! ../adapters/adapters.js */
+
+/*! ../agents/DeepSeekSecurityAgent */
+
+/*! ../agents/EnhancedArchitectureAgent */
+
+/*! ../agents/EnhancedCodeQualityAgent */
+
+/*! ../agents/EnhancedDocumentationAgent */
+
+/*! ../agents/EnhancedPerformanceAgent */
+
+/*! ../agents/EnhancedSecurityAgent */
+
+/*! ../agents/IntegrationAgent */
+
+/*! ../cancel/CanceledError.js */
+
+/*! ../cancel/isCancel.js */
+
+/*! ../classes/comparator */
+
+/*! ../classes/comparator.js */
+
+/*! ../classes/range */
+
+/*! ../classes/range.js */
+
+/*! ../classes/semver */
+
+/*! ../core/AxiosError.js */
+
+/*! ../core/AxiosHeaders.js */
+
+/*! ../core/buildFullPath.js */
+
+/*! ../core/mergeConfig.js */
+
+/*! ../core/settle.js */
+
+/*! ../crypto */
+
+/*! ../crypto/crypto */
+
+/*! ../defaults/index.js */
+
+/*! ../defaults/transitional.js */
+
+/*! ../env/data.js */
+
+/*! ../functions/cmp */
+
+/*! ../functions/compare.js */
+
+/*! ../functions/gt */
+
+/*! ../functions/gte */
+
+/*! ../functions/lt */
+
+/*! ../functions/lte */
+
+/*! ../functions/satisfies */
+
+/*! ../functions/satisfies.js */
+
+/*! ../helpers/AxiosTransformStream.js */
+
+/*! ../helpers/AxiosURLSearchParams.js */
+
+/*! ../helpers/ZlibHeaderTransformStream.js */
+
+/*! ../helpers/buildURL.js */
+
+/*! ../helpers/callbackify.js */
+
+/*! ../helpers/combineURLs.js */
+
+/*! ../helpers/composeSignals.js */
+
+/*! ../helpers/estimateDataURLDecodedBytes.js */
+
+/*! ../helpers/formDataToJSON.js */
+
+/*! ../helpers/formDataToStream.js */
+
+/*! ../helpers/fromDataURI.js */
+
+/*! ../helpers/isAbsoluteURL.js */
+
+/*! ../helpers/parseHeaders.js */
+
+/*! ../helpers/parseProtocol.js */
+
+/*! ../helpers/progressEventReducer.js */
+
+/*! ../helpers/readBlob.js */
+
+/*! ../helpers/resolveConfig.js */
+
+/*! ../helpers/toFormData.js */
+
+/*! ../helpers/toURLEncodedForm.js */
+
+/*! ../helpers/trackStream.js */
+
+/*! ../helpers/validator.js */
+
+/*! ../internal/constants */
+
+/*! ../internal/debug */
+
+/*! ../internal/identifiers */
+
+/*! ../internal/lrucache */
+
+/*! ../internal/parse-options */
+
+/*! ../internal/re */
+
+/*! ../platform/index.js */
+
+/*! ../platform/node/classes/FormData.js */
+
+/*! ../services/ContextEngine */
+
+/*! ../services/DeepSeekService */
+
+/*! ../services/GeminiService */
+
+/*! ../transporters */
+
+/*! ../util */
+
+/*! ../utils.js */
+
+/*! ./../core/settle.js */
+
+/*! ./../helpers/buildURL.js */
+
+/*! ./../utils.js */
+
+/*! .//URL-impl.js */
+
+/*! ./AuthService */
+
+/*! ./AxiosError.js */
+
+/*! ./AxiosHeaders.js */
+
+/*! ./CanceledError.js */
+
+/*! ./DeepSeekBaseAgent */
+
+/*! ./EnhancedBaseAgent */
+
+/*! ./InterceptorManager.js */
+
+/*! ./Object.getPrototypeOf */
+
+/*! ./Reflect.getPrototypeOf */
+
+/*! ./URL */
+
+/*! ./abort.js */
+
+/*! ./actualApply */
+
+/*! ./adapters/adapters.js */
+
+/*! ./assert-valid-pattern.js */
+
+/*! ./ast.js */
+
+/*! ./async.js */
+
+/*! ./auth/authclient */
+
+/*! ./auth/awsclient */
+
+/*! ./auth/awsrequestsigner */
+
+/*! ./auth/baseexternalclient */
+
+/*! ./auth/computeclient */
+
+/*! ./auth/downscopedclient */
+
+/*! ./auth/envDetect */
+
+/*! ./auth/externalclient */
+
+/*! ./auth/googleauth */
+
+/*! ./auth/iam */
+
+/*! ./auth/identitypoolclient */
+
+/*! ./auth/idtokenclient */
+
+/*! ./auth/impersonated */
+
+/*! ./auth/jwtaccess */
+
+/*! ./auth/jwtclient */
+
+/*! ./auth/loginticket */
+
+/*! ./auth/oauth2client */
+
+/*! ./auth/passthrough */
+
+/*! ./auth/pluggable-auth-client */
+
+/*! ./auth/refreshclient */
+
+/*! ./authclient */
+
+/*! ./awsclient */
+
+/*! ./awsrequestsigner */
+
+/*! ./baseexternalclient */
+
+/*! ./brace-expressions.js */
+
+/*! ./browser.js */
+
+/*! ./browser/crypto */
+
+/*! ./buildFullPath.js */
+
+/*! ./buildURL.js */
+
+/*! ./cancel/CancelToken.js */
+
+/*! ./cancel/CanceledError.js */
+
+/*! ./cancel/isCancel.js */
+
+/*! ./classes/FormData.js */
+
+/*! ./classes/URLSearchParams.js */
+
+/*! ./classes/comparator */
+
+/*! ./classes/range */
+
+/*! ./classes/semver */
+
+/*! ./colours */
+
+/*! ./common */
+
+/*! ./common/utils.js */
+
+/*! ./comparator */
+
+/*! ./compare */
+
+/*! ./compare-build */
+
+/*! ./computeclient */
+
+/*! ./constants */
+
+/*! ./cookies.js */
+
+/*! ./core/Axios.js */
+
+/*! ./core/AxiosError.js */
+
+/*! ./core/AxiosHeaders.js */
+
+/*! ./core/mergeConfig.js */
+
+/*! ./data-stream */
+
+/*! ./db.json */
+
+/*! ./debug */
+
+/*! ./defaultawssecuritycredentialssupplier */
+
+/*! ./defaults/index.js */
+
+/*! ./defer.js */
+
+/*! ./dispatchRequest.js */
+
+/*! ./env/data.js */
+
+/*! ./envDetect */
+
+/*! ./eq */
+
+/*! ./escape.js */
+
+/*! ./executable-response */
+
+/*! ./externalAccountAuthorizedUserClient */
+
+/*! ./externalclient */
+
+/*! ./fetch.js */
+
+/*! ./filesubjecttokensupplier */
+
+/*! ./functionApply */
+
+/*! ./functionCall */
+
+/*! ./functions/clean */
+
+/*! ./functions/cmp */
+
+/*! ./functions/coerce */
+
+/*! ./functions/compare */
+
+/*! ./functions/compare-build */
+
+/*! ./functions/compare-loose */
+
+/*! ./functions/diff */
+
+/*! ./functions/eq */
+
+/*! ./functions/gt */
+
+/*! ./functions/gte */
+
+/*! ./functions/inc */
+
+/*! ./functions/lt */
+
+/*! ./functions/lte */
+
+/*! ./functions/major */
+
+/*! ./functions/minor */
+
+/*! ./functions/neq */
+
+/*! ./functions/parse */
+
+/*! ./functions/patch */
+
+/*! ./functions/prerelease */
+
+/*! ./functions/rcompare */
+
+/*! ./functions/rsort */
+
+/*! ./functions/satisfies */
+
+/*! ./functions/sort */
+
+/*! ./functions/valid */
+
+/*! ./gOPD */
+
+/*! ./gaxios */
+
+/*! ./gcp-residency */
+
+/*! ./glob.js */
+
+/*! ./gt */
+
+/*! ./gte */
+
+/*! ./has-magic.js */
+
+/*! ./helperClasses */
+
+/*! ./helpers */
+
+/*! ./helpers/HttpStatusCode.js */
+
+/*! ./helpers/bind.js */
+
+/*! ./helpers/formDataToJSON.js */
+
+/*! ./helpers/isAxiosError.js */
+
+/*! ./helpers/spread.js */
+
+/*! ./helpers/toFormData.js */
+
+/*! ./http.js */
+
+/*! ./identitypoolclient */
+
+/*! ./idtokenclient */
+
+/*! ./ignore.js */
+
+/*! ./impersonated */
+
+/*! ./implementation */
+
+/*! ./interceptor */
+
+/*! ./internal/constants */
+
+/*! ./internal/identifiers */
+
+/*! ./internal/re */
+
+/*! ./isNaN */
+
+/*! ./isURLSameOrigin.js */
+
+/*! ./jwtaccess */
+
+/*! ./jwtclient */
+
+/*! ./lib/iterate.js */
+
+/*! ./lib/mappingTable.json */
+
+/*! ./lib/parse.js */
+
+/*! ./lib/sign-stream */
+
+/*! ./lib/state.js */
+
+/*! ./lib/stringify.js */
+
+/*! ./lib/terminator.js */
+
+/*! ./lib/verify-stream */
+
+/*! ./logging-utils */
+
+/*! ./loginticket */
+
+/*! ./lt */
+
+/*! ./lte */
+
+/*! ./managers/AgentManager */
+
+/*! ./managers/DeepSeekAgentManager */
+
+/*! ./managers/ProjectScanner */
+
+/*! ./md5.js */
+
+/*! ./mergeConfig.js */
+
+/*! ./native.js */
+
+/*! ./neq */
+
+/*! ./nil.js */
+
+/*! ./node.js */
+
+/*! ./node/crypto */
+
+/*! ./node/index.js */
+
+/*! ./oauth2client */
+
+/*! ./oauth2common */
+
+/*! ./options */
+
+/*! ./outside */
+
+/*! ./parallel.js */
+
+/*! ./param-bytes-for-alg */
+
+/*! ./parse */
+
+/*! ./parse-proxy-response */
+
+/*! ./parse.js */
+
+/*! ./parseProtocol.js */
+
+/*! ./pattern.js */
+
+/*! ./pluggable-auth-client */
+
+/*! ./pluggable-auth-handler */
+
+/*! ./populate.js */
+
+/*! ./processor.js */
+
+/*! ./range */
+
+/*! ./ranges/gtr */
+
+/*! ./ranges/intersects */
+
+/*! ./ranges/ltr */
+
+/*! ./ranges/max-satisfying */
+
+/*! ./ranges/min-satisfying */
+
+/*! ./ranges/min-version */
+
+/*! ./ranges/outside */
+
+/*! ./ranges/simplify */
+
+/*! ./ranges/subset */
+
+/*! ./ranges/to-comparators */
+
+/*! ./ranges/valid */
+
+/*! ./readBlob.js */
+
+/*! ./reflectApply */
+
+/*! ./refreshclient */
+
+/*! ./regex.js */
+
+/*! ./retry */
+
+/*! ./rng.js */
+
+/*! ./semver */
+
+/*! ./serial.js */
+
+/*! ./serialOrdered.js */
+
+/*! ./services/AuthService */
+
+/*! ./services/DeepSeekService */
+
+/*! ./sha1.js */
+
+/*! ./shams */
+
+/*! ./speedometer.js */
+
+/*! ./stringify.js */
+
+/*! ./stscredentials */
+
+/*! ./throttle.js */
+
+/*! ./toFormData.js */
+
+/*! ./tostring */
+
+/*! ./transformData.js */
+
+/*! ./transitional.js */
+
+/*! ./transporters */
+
+/*! ./ui/ReviewPanel */
+
+/*! ./ui/SettingsView */
+
+/*! ./unescape.js */
+
+/*! ./url-state-machine */
+
+/*! ./urlsubjecttokensupplier */
+
+/*! ./util */
+
+/*! ./utils.js */
+
+/*! ./v1.js */
+
+/*! ./v3.js */
+
+/*! ./v35.js */
+
+/*! ./v4.js */
+
+/*! ./v5.js */
+
+/*! ./validate.js */
+
+/*! ./version.js */
+
+/*! ./walker.js */
+
+/*! ./windows.js */
+
+/*! ./xhr.js */
+
+/*! @babel/parser */
+
+/*! @google/generative-ai */
+
+/*! agent-base */
+
+/*! assert */
+
+/*! asynckit */
+
+/*! axios */
+
+/*! balanced-match */
+
+/*! base64-js */
+
+/*! bignumber.js */
+
+/*! brace-expansion */
+
+/*! buffer */
+
+/*! buffer-equal-constant-time */
+
+/*! bundle-name */
+
+/*! call-bind-apply-helpers */
+
+/*! call-bind-apply-helpers/functionApply */
+
+/*! call-bind-apply-helpers/functionCall */
+
+/*! child_process */
+
+/*! combined-stream */
+
+/*! crypto */
+
+/*! debug */
+
+/*! default-browser */
+
+/*! default-browser-id */
+
+/*! define-lazy-prop */
+
+/*! delayed-stream */
+
+/*! dunder-proto/get */
+
+/*! ecdsa-sig-formatter */
+
+/*! es-define-property */
+
+/*! es-errors */
+
+/*! es-errors/eval */
+
+/*! es-errors/range */
+
+/*! es-errors/ref */
+
+/*! es-errors/syntax */
+
+/*! es-errors/type */
+
+/*! es-errors/uri */
+
+/*! es-object-atoms */
+
+/*! es-set-tostringtag */
+
+/*! events */
+
+/*! extend */
+
+/*! follow-redirects */
+
+/*! form-data */
+
+/*! fs */
+
+/*! function-bind */
+
+/*! gaxios */
+
+/*! gcp-metadata */
+
+/*! get-intrinsic */
+
+/*! get-proto */
+
+/*! get-proto/Object.getPrototypeOf */
+
+/*! get-proto/Reflect.getPrototypeOf */
+
+/*! glob */
+
+/*! google-auth-library */
+
+/*! google-logging-utils */
+
+/*! gopd */
+
+/*! gtoken */
+
+/*! has-flag */
+
+/*! has-symbols */
+
+/*! has-symbols/shams */
+
+/*! has-tostringtag/shams */
+
+/*! hasown */
+
+/*! http */
+
+/*! http2 */
+
+/*! https */
+
+/*! https-proxy-agent */
+
+/*! is-docker */
+
+/*! is-inside-container */
+
+/*! is-stream */
+
+/*! is-wsl */
+
+/*! json-bigint */
+
+/*! jwa */
+
+/*! jws */
+
+/*! lru-cache */
+
+/*! math-intrinsics/abs */
+
+/*! math-intrinsics/floor */
+
+/*! math-intrinsics/max */
+
+/*! math-intrinsics/min */
+
+/*! math-intrinsics/pow */
+
+/*! math-intrinsics/round */
+
+/*! math-intrinsics/sign */
+
+/*! mime-db */
+
+/*! mime-types */
+
+/*! minimatch */
+
+/*! minipass */
+
+/*! ms */
+
+/*! net */
+
+/*! node-fetch */
+
+/*! node:buffer */
+
+/*! node:child_process */
+
+/*! node:events */
+
+/*! node:fs */
+
+/*! node:fs/promises */
+
+/*! node:os */
+
+/*! node:path */
+
+/*! node:process */
+
+/*! node:stream */
+
+/*! node:string_decoder */
+
+/*! node:url */
+
+/*! node:util */
+
+/*! open */
+
+/*! os */
+
+/*! path */
+
+/*! path-scurry */
+
+/*! proxy-from-env */
+
+/*! punycode */
+
+/*! querystring */
+
+/*! run-applescript */
+
+/*! safe-buffer */
+
+/*! safe-buffer. MIT License. Feross Aboukhadijeh <https://feross.org/opensource> */
+
+/*! semver */
+
+/*! stream */
+
+/*! supports-color */
+
+/*! tls */
+
+/*! tr46 */
+
+/*! tty */
+
+/*! url */
+
+/*! util */
+
+/*! uuid */
+
+/*! vscode */
+
+/*! webidl-conversions */
+
+/*! whatwg-url */
+
+/*! wsl-utils */
+
+/*! zlib */
+
+/*!**************************!*\
+  !*** ./src/extension.ts ***!
+  \**************************/
+
+/**
+ * @license
+ * Copyright 2024 Google LLC
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *   http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */

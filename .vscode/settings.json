@@ -1,0 +1,43 @@
+{
+    "deepseekReviewer": {
+        "projectId": "gen-ai-lab-a-c2c8",
+        "region": "global",
+        "model": "deepseek-ai/deepseek-v3.2-maas",
+        "maxTokens": 8192,
+        "temperature": 0.6,
+        "topP": 0.95,
+        "stream": false,
+        "enabledAgents": [
+            "security",
+            "quality",
+            "performance",
+            "documentation",
+            "architecture"
+        ],
+        "autoScan": false,
+        "showNotifications": true,
+        "verboseLogging": false
+    },
+    "files.exclude": {
+        "out": false,
+        "dist": true,
+        "node_modules": true,
+        ".vscode-test": true
+    },
+    "search.exclude": {
+        "out": true,
+        "dist": true,
+        "node_modules": true
+    },
+    "typescript.tsc.autoDetect": "off",
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit"
+    },
+    "editor.formatOnSave": true,
+    "[typescript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    }
+}

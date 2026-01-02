@@ -1,0 +1,35 @@
+# Keep these changes
+.vscode/**
+.vscode-test/**
+src/**  # Keep source excluded
+.gitignore
+.vscodeignore
+**/tsconfig.json
+**/.eslintrc.json
+**/.prettierrc.json
+**/jest.config.json
+**/webpack.config.js
+**/*.map
+**/*.ts
+**/__tests__
+**/__mocks__
+node_modules/**
+out/test/**
+coverage/**
+*.md
+*.png
+*.svg
+scripts/**
+CHANGELOG.md
+LICENSE
+
+# Include the built extension
+!dist/**
+!out/**
+
+# But exclude source maps and tests
+**/*.map
+out/test/**
+
+# Remove or modify these lines:
+# dist/**  # This should NOT be excluded - it contains the built extension!
